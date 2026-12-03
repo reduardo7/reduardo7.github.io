@@ -1,5 +1,5 @@
 /**
- * Frusita — home + política de privacidad.
+ * Frusita — home, política de privacidad y términos y condiciones.
  * Paleta tomada de la app (app/src/theme/index.ts): fondo casi negro, lima,
  * turquesa y rosa. Sin dependencias ni JavaScript.
  */
@@ -777,6 +777,43 @@ a:hover {
   background: var(--surface-2);
   color: var(--text);
   font-size: 0.86em;
+}
+
+.table-wrap {
+  margin: 18px 0;
+  overflow-x: auto;
+}
+
+.doc__body table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.doc__body caption {
+  margin-bottom: 10px;
+  color: var(--subtle);
+  font-size: 0.82rem;
+  text-align: left;
+}
+
+.doc__body th,
+.doc__body td {
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.doc__body th {
+  background: var(--surface-2);
+  color: var(--text);
+  font-weight: 650;
+}
+
+.doc__body tbody tr:nth-child(even) td {
+  background: rgb(255 255 255 / 55%);
 }
 
 .note {
