@@ -9,8 +9,7 @@ GitHub Pages serves the repo root as-is.
 - `npm start` (alias `npm run dev`) → `node scripts/serve.js`, <http://127.0.0.1:8080/>.
   Override with `PORT=3000 npm start`, `HOST=0.0.0.0`.
 - `npm run start:frusita` (alias `npm run dev:frusita`) serves only `frusita/`
-  as the site root at <http://127.0.0.1:3003/>; use it to preview the app site and
-  its privacy policy without the parent index.
+  as the site root at <http://127.0.0.1:3003/> (see `frusita/AGENTS.md`).
 - There is no lint/format/test script. `.prettierrc.js` + `.editorconfig` define the style
   (2 spaces, LF, 100 cols, single quotes, trailing commas); Prettier is not installed, so
   match it by hand and verify changes by loading the page.
@@ -30,17 +29,17 @@ GitHub Pages serves the repo root as-is.
 - `x28-control/` and `akoko-privacy-policy.html` are legacy self-contained pages with inline
   CSS and a different look. Leave their style alone unless asked, and do not move or rename
   them: they are live URLs linked from Play Store listings.
-- `frusita/` is the Frusita app site: a home plus `privacy.html`, the URL declared in its
-  Google Play listing. It is a self-contained sub-site (own `styles.css` and `assets/`, brand
-  palette from the app) linked from the root index; pages use relative URLs only.
-- `frusita/` is bilingual: Spanish at the root (`index.html`, `privacy.html`, `terms.html`,
-  the canonical URLs) and English mirrors under `frusita/en/` (relative `../` asset paths).
-  Both versions are hand-written, no JS and no build: when you edit one, mirror the change in
-  the other, update the `hreflang` links, and keep the `ES`/`EN` switch in the header nav
-  (`.lang-switch`) pointing at the equivalent page.
 - `git-productivity.sh` must stay at the repo root — it is distributed as
   `curl -s https://reduardo7.github.io/git-productivity.sh | bash`. It uses BSD `date -v`,
   so it only runs on macOS, not Linux/GNU date.
+
+## Sub-projects
+
+- `frusita/` — site for the Frusita app: a home, the privacy policy declared in its Google Play
+  listing, and terms. It is self-contained (own `styles.css`, own `assets/`, brand palette from
+  the app, relative URLs only). Everything specific to it — structure, bilingual workflow,
+  relative paths, CSS, legal copy — is documented in `frusita/AGENTS.md`; read that file before
+  working inside the folder.
 
 ## Gotchas
 
