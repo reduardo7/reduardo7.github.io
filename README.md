@@ -48,7 +48,8 @@ La numeración (`01`, `02`, …) es automática. Cada item admite `--link-list-a
 ## Frusita
 
 La aplicación Frusita tiene su propio sitio dentro de `frusita/`: el home y la
-política de privacidad declarada en Google Play.
+política de privacidad declarada en Google Play. Está en español (en la raíz, las
+URL canónicas) y en inglés (`en/`), con un selector `ES` / `EN` en la cabecera.
 
 ```bash
 npm run start:frusita
@@ -60,4 +61,6 @@ Lo sirve en <http://127.0.0.1:3003/> (el home; la política queda en
 
 - <https://reduardo7.github.io/frusita/>
 - <https://reduardo7.github.io/frusita/privacy.html>
+- <https://reduardo7.github.io/frusita/en/>
+- <https://reduardo7.github.io/frusita/en/privacy.html>
 

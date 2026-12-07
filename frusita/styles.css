@@ -133,9 +133,10 @@ a:hover {
 
 .site-header__inner {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 12px 20px;
   min-height: var(--header-h);
 }
 
@@ -201,16 +202,77 @@ a:hover {
   color: var(--berry);
 }
 
-@media (max-width: 640px) {
-  /* En móvil el header deja solo el acceso a la política: el CTA de Play
-     aparece en el hero y en el pie. */
-  .site-nav a:not(.nav-privacy) {
+/* Selector de idioma: ES / EN. El idioma actual no es un enlace. */
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 70%);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.lang-switch > * {
+  padding: 5px 9px;
+  border-radius: 999px;
+}
+
+.lang-switch a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.lang-switch a:hover {
+  background: rgb(216 27 74 / 10%);
+  color: var(--berry);
+}
+
+.lang-switch [aria-current='true'] {
+  background: var(--berry);
+  color: var(--on-berry);
+}
+
+@media (max-width: 780px) {
+  /* En móvil el header deja solo el acceso a la política y el idioma: el CTA
+     de Play aparece en el hero y en el pie. */
+  .site-nav {
+    gap: 10px;
+    font-size: 0.88rem;
+  }
+
+  .site-nav > a:not(.nav-privacy) {
     display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Marca, acceso a la política y selector tienen que entrar en una línea. */
+  .site-header__inner {
+    gap: 6px 10px;
   }
 
   .site-nav {
-    gap: 0;
-    font-size: 0.88rem;
+    gap: 8px;
+    font-size: 0.84rem;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+  }
+
+  .lang-switch {
+    font-size: 0.72rem;
+  }
+
+  .lang-switch > * {
+    padding: 5px 7px;
   }
 }
 

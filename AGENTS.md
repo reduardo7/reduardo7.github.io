@@ -33,6 +33,11 @@ GitHub Pages serves the repo root as-is.
 - `frusita/` is the Frusita app site: a home plus `privacy.html`, the URL declared in its
   Google Play listing. It is a self-contained sub-site (own `styles.css` and `assets/`, brand
   palette from the app) linked from the root index; pages use relative URLs only.
+- `frusita/` is bilingual: Spanish at the root (`index.html`, `privacy.html`, `terms.html`,
+  the canonical URLs) and English mirrors under `frusita/en/` (relative `../` asset paths).
+  Both versions are hand-written, no JS and no build: when you edit one, mirror the change in
+  the other, update the `hreflang` links, and keep the `ES`/`EN` switch in the header nav
+  (`.lang-switch`) pointing at the equivalent page.
 - `git-productivity.sh` must stay at the repo root — it is distributed as
   `curl -s https://reduardo7.github.io/git-productivity.sh | bash`. It uses BSD `date -v`,
   so it only runs on macOS, not Linux/GNU date.
